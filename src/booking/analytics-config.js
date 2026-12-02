@@ -1,4 +1,4 @@
 export const analyticsConfig = {
-  metrikaCounterId: 0,
+  metrikaCounterId: 114838132,
   sessionTimeoutMs: 30 * 60 * 1000
 };
